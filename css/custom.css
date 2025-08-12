@@ -1,0 +1,108 @@
+
+.carousel-caption{
+    background-color: #310e29;
+    width: 100%;
+    left:0;
+    bottom: 0;
+    padding-bottom: 2rem;
+    padding-left: 2rem;
+}
+
+.hot .col-lg-4 .box{
+    padding-top: 3rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+   
+}
+
+.section-divider{ 
+    margin: 3rem 0;
+}
+
+.footer-section {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: #310e29;
+}
+
+@media (min-width: 1200px) {
+  .feature-heading {
+    margin-top: 10rem;
+  }
+}
+
+@media (max-width: 540px) {
+    .carouselImg {
+        display: none;
+    }
+    
+    .team {
+        margin-top: 2rem;
+    }
+}
+
+#navbar-brand{
+    text-align:left;
+}
+
+#logo{
+  text-align:right;  
+}
+
+
+#com{
+  display: block;
+  font-weight: bold;
+  font-size: 40px;
+  color: #310e2f;
+  margin:auto;
+  text-align:center;
+    padding-bottom: 10px;
+}
+
+
+#heading{
+    padding-top: 40px;
+    font-size: 85px;
+    text-align:center;
+    font-family: Georgia, ;
+    color: #6e1492;
+    font-weight: bold;
+}
+
+#subheading{
+    padding-top: 20px;
+    font-size: 20px;
+    text-align:center;
+    font-family: Georgia, ;
+    color: #2b0e31;
+    font-weight: bold; 
+}
+
+.card-group{
+    padding-top: 55px;
+}
+
+.star-gold {
+  color: gold;
+}
+
+.question-design{
+    align-content: center;
+    size: 100px;
+}
+
+
+.icon-container {
+  text-align: center; 
+  margin-top: 50px;    
+}
+
+.fa-clipboard-question {
+  color: #333;        
+}
+
+.card{
+    text-align: center;
+    card
+}
